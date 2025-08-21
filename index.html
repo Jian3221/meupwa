@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebApp</title>
+
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-72x72.png" />
+    <link rel="apple-touch-icon" href="icons/icon-96x96.png" />
+    <link rel="apple-touch-icon" href="icons/icon-128x128.png" />
+    <link rel="apple-touch-icon" href="icons/icon-144x144.png" />
+    <link rel="apple-touch-icon" href="icons/icon-152x152.png" />
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png" />
+    <link rel="apple-touch-icon" href="icons/icon-384x384.png" />
+    <link rel="apple-touch-icon" href="icons/icon-512x512.png" />
+    <meta name="apple-mobile-web-app-status-bar" content="#db4938" />
+    <meta name="theme-color" content="#db4938" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <script>
+        if ("serviceWorker" in navigator) {
+            window.addEventListener("load", function () {
+                navigator.serviceWorker
+                    .register("/meupwa/service-worker.js")
+                    .then(res => console.log("service worker registered"))
+                    .catch(err => console.log("service worker not registered", err))
+            })
+        }
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-sm bg-dark navbar-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Jian Carlos</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="outros.html">Outros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="fotos.html">Fotos</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <div class="container">
+
+        <div class="row">
+            <div class="col-sm-12 col-md-4">
+                <h1 class="d-flex justify-content-center">Giant Pand</h1>
+                <img src="panda.png" alt="Pand" class="img-fluid">
+            </div>
+            <div class="col-sm-12 col-md-8 d-flex align-items-center">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate adipisci officiis non? Accusantium
+                    non sunt sapiente fugiat accusamus officiis assumenda porro quis temporibus. Velit ex commodi fugit
+                    quam, praesentium quod.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate adipisci officiis non?
+                    Accusantium
+                    non sunt sapiente fugiat accusamus officiis assumenda porro quis temporibus. Velit ex commodi fugit
+                    quam, praesentium quod.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate adipisci officiis non?
+                    Accusantium
+                    non sunt sapiente fugiat accusamus officiis assumenda porro quis temporibus. Velit ex commodi fugit
+                    quam, praesentium quod.
+                </p>
+            </div>
+        </div>
+
+        <br>
+
+        <div class="row">
+            <div class="col-sm-12 col-md-4 order-md-last">
+                <h1 class="d-flex justify-content-center">Sea Turtle</h1>
+                <img src="sea_turtle.jpg" alt="Turtle" class="img-fluid">
+            </div>
+            <div class="col-sm-12 col-md-8 d-flex align-items-center order-md-first">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Illum quidem quasi vitae iusto ad nam
+                    aliquid,
+                    pariatur nostrum provident blanditiis saepe harum quam consequuntur, praesentium, hic quos nobis
+                    culpa
+                    quo.
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptate adipisci officiis non?
+                    Accusantium
+                    non sunt sapiente fugiat accusamus officiis assumenda porro quis temporibus. Velit ex commodi fugit
+                    quam, praesentium quod.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js"
+        integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
